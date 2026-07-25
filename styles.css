@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+::selection {
+  background: #64748b;
+  color: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+a {
+  transition: all 0.2s ease;
+}
+
+:root {
+  --theme-bg: #f8fafc;
+  --theme-surface: #ffffff;
+  --theme-surface-2: #f1f5f9;
+  --theme-text: #0f172a;
+  --theme-muted: #475569;
+  --theme-accent: #2563eb;
+  --theme-accent-soft: #dbeafe;
+  --theme-border: #e2e8f0;
+}
